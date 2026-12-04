@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://frf60.github.io/tutorbygssd/sitemap.xml
